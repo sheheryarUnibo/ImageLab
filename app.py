@@ -1,10 +1,10 @@
 
 import streamlit as st
 from PIL import Image
-from algorithms.otsu_algorithm import otsu_threshold
-from algorithms.niblack_algorithm import niblack_threshold
-from algorithms.sauvola_algorithm import sauvola_threshold
-from algorithms.bernsen_algorithm import bernsen_threshold
+from otsu_algorithm import otsu_threshold
+from niblack_algorithm import niblack_threshold
+from sauvola_algorithm import sauvola_threshold
+from bernsen_algorithm import bernsen_threshold
 import io
 
 
